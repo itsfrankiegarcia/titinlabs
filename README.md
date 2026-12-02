@@ -10,3 +10,4 @@ I designed and built the original site on Shopify: custom theme sections written
 - Every image, stylesheet and font is stored in `assets/`, so the pages load nothing from Shopify.
 - Links between pages work. Store-only links and buttons (cart, checkout, account, search, sign-up forms) and the social media links show a short "archived copy" notice instead.
 - Pages are served from `/titinlabs/`. To host the archive at a different path, rebuild it with that path.
+- The home page shows the December 2026 redesign (red accent). The other pages are from the earlier green design, and its files stay in `assets/` while the redesign's files are in `assets/v2/`.
