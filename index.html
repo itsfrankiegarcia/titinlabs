@@ -4098,6 +4098,11 @@ rgb(var(--color-border-rgb) / 1.0); --border-radius:
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Articles button: phones only (the stacked layout below 641px) */
+@media screen and (min-width: 641px) {
+  .tl-hhero__cta-articles-awdfnsewxvkcrefrxttlhomeheromain { display: none !important; }
+}
+
 /* Store / Articles: see-through glass with gold text at rest; on hover the border and text glow gold */
 .tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain {
   background-color: rgba(255,255,255,0.08);
@@ -4230,6 +4235,8 @@ rgb(var(--color-border-rgb) / 1.0); --border-radius:
     justify-content: center;
   }
   .tl-hhero__ctas-awdfnsewxvkcrefrxttlhomeheromain .tl-hhero__cta-stacked-awdfnsewxvkcrefrxttlhomeheromain { padding-top: 2px; padding-bottom: 2px; }
+  /* The word sat 2px below centre on phones; 2px less padding on top, 2px more below lifts it to the middle */
+  .tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain { padding-top: 13px; padding-bottom: 17px; }
   /* Phones draw the hero's lines smaller, so desktop's 8px blur erased them into a flat grey.
      Same glass as desktop (frost + brightness), with the blur scaled down so the lines still show through. */
   .tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain {
@@ -4347,7 +4354,7 @@ Alan Bautista | /titinlabs/pages/alan-bautista/" role="region" aria-label="Lates
             <a href="/titinlabs/collections/store-collection/" class="tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain">Store</a>
           
           
-            <a href="/titinlabs/pages/all-articles/" class="tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain">Articles</a>
+            <a href="/titinlabs/pages/all-articles/" class="tl-hhero__cta-secondary-awdfnsewxvkcrefrxttlhomeheromain tl-hhero__cta-articles-awdfnsewxvkcrefrxttlhomeheromain">Articles</a>
           
         </div>
 
