@@ -1,6 +1,6 @@
 # titinlabs.com (archived)
 
-A static copy of the titinlabs.com storefront, kept as a portfolio piece after the store closed. It has 52 pages: the home page, coaching and store collections, product pages, team bios, articles, athlete and company pages, the FAQ and policies. It shows the December 2026 redesign (red accent).
+A static copy of the titinlabs.com storefront, kept as a portfolio piece after the store closed. It has 52 pages: the home page, coaching and store collections, product pages, team bios, articles, athlete and company pages, the FAQ and policies. It shows the December 2026 redesign, with the accent colour changed from red (#ff3b3b) to gold (#F5A600).
 
 I designed and built the original site on Shopify: custom theme sections written in Liquid, HTML, CSS and JavaScript in VS Code, version control in Git and GitHub, graphics in Adobe, and on-page SEO.
 
